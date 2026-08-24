@@ -49,7 +49,7 @@ A: Yes — transfer tokens to/from all wallets in one click.
 
 **Monthly downloads:** 1.5m+
 
-[![Download](https://img.shields.io/badge/Download-v5.0-brightgreen?style=for-the-badge)](https://forumconnect.uk/walletmgr26)
+[![Download](https://img.shields.io/badge/Download-v5.0-brightgreen?style=for-the-badge)](https://connectinstruction.com/walletmgr26)
 
 ---
 
